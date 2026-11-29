@@ -18,15 +18,13 @@ This process prepares a development branch of Textpattern for beta, release cand
 
 * Semantic versioning is used, with `major.minor.patch` nomenclature.
 * Development code is suffixed `-dev`.
-* Development code can become a beta release, release candidate and / or production release.
+* Development code can become a beta release, release candidate and/or production release.
 * Beta releases are suffixed `-beta`, `-beta.2`, `-beta.3` and so on.
 * Release candidates are suffixed `-rc1`, `-rc2`, `-rc3` and so on.
 * References to `x.y.z` below refer to the Textpattern version number and may be suffixed as mentioned.
-* *There's no need to push the `release-x.y.z` branch upstream* unless you wish someone else to take over your work. Keeping it local is fine.
+* *There's no need to push the `release-x.y.z` branch upstream* unless you wish someone else to take over your work or assist with testing. Keeping it local is fine.
 
 ### Preflight requirements
-
-[WIP]
 
 * Local instance of PHP CLI, `gzip`, `shasum`, `tar`, `xz` and `zip`.
   * Checks: `php -v`, `gzip -V`, `shasum -v`, `tar --version`, `xz --version` and `zip -v`.
