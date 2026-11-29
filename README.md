@@ -71,8 +71,6 @@ git checkout -b release-x.y.z
 Update version number(s) and remove any references to 'upcoming' in:
 
 * `README.txt`
-* `INSTALL.txt`
-* `UPGRADE.txt`
 * `package.json`
 * `README.md` (including the download file IDs - add 3 usually, but check for beta release(s)).
 * The `version` preference value in `textpattern/vendors/Textpattern/DB/Data/core.prefs`.
