@@ -136,7 +136,9 @@ Fix anything that doesn't work, and commit atomic changes to the `release-x.y.z`
 
 ### Step 8: Update history
 
-Update `HISTORY.txt` to tag the release with a date stamp and commit with message of the format `This is x.y.z`.
+Update `HISTORY.txt` to tag the release with the date stamp of the announcement blog post. This could be in the future.
+
+Commit with message of the format `This is x.y.z`.
 
 ### Step 9: Merge to the main repo and push it upstream
 
