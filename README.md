@@ -1,3 +1,5 @@
+[WIP] Moving to `textpattern/textpattern` -- see https://github.com/textpattern/textpattern-toolbelt/issues/34
+
 # Developer Toolbelt for Textpattern CMS
 
 A collection of tools which help make [Textpattern CMS](https://textpattern.com/) releases.
