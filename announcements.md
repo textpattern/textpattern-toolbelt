@@ -1,3 +1,5 @@
+[WIP] Moving to `textpattern/textpattern` -- see https://github.com/textpattern/textpattern-toolbelt/issues/34
+
 # Announcements
 
 ## Preflight
