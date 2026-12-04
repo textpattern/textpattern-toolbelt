@@ -1,4 +1,8 @@
-[WIP] Moving to `textpattern/textpattern` -- see https://github.com/textpattern/textpattern-toolbelt/issues/34
+> [!IMPORTANT]
+> Lifted & shifted to [textpattern/textpattern](https://github.com/textpattern/textpattern). See https://github.com/textpattern/textpattern-toolbelt/issues/34 for context.
+
+> [!CAUTION]
+> The following -- and any file(s) in this repo -- may be inaccurate, outdated or both. Please drive carefully.
 
 # Developer Toolbelt for Textpattern CMS
 
